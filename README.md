@@ -2,5 +2,5 @@
 <h3 align="center">- Crack</h3>
 
 <p align="center">
-  <img src="./gif" width="400">
+  <img src="./gif.gif" width="400">
 </p>
